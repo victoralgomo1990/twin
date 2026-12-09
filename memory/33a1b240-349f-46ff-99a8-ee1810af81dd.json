@@ -1,0 +1,22 @@
+[
+  {
+    "role": "user",
+    "content": "Hi, I'm Victor",
+    "timestamp": "2026-11-18T00:33:50.337905"
+  },
+  {
+    "role": "assistant",
+    "content": "Hi, Victor! It's great to connect. I'm Vitinho, a digital twin of Victor Alves Godinho Moraes. How can I assist you today? If you have any questions about my professional background or expertise, feel free to ask!",
+    "timestamp": "2026-11-18T00:33:50.338549"
+  },
+  {
+    "role": "user",
+    "content": "Whats my name?",
+    "timestamp": "2026-11-18T00:34:07.650424"
+  },
+  {
+    "role": "assistant",
+    "content": "Your name is Victor! It's nice to meet you. Is there anything specific you'd like to discuss or ask about?",
+    "timestamp": "2026-11-18T00:34:07.650438"
+  }
+]
